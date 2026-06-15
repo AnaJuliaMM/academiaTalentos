@@ -1,0 +1,61 @@
+.selector-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+.logo h2 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.buttons-group {
+    display: flex;
+    width: 100%;
+    gap: 8px;
+}
+
+.sport-btn {
+    flex: 1;
+    padding: 12px 8px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #f0f0f0;
+    color: #333333;
+    transition: all 0.2s ease;
+    font-size: 0.9rem;
+}
+
+/* Quando o botão estiver ativo, ele ganha as cores dinâmicas do esporte! */
+.sport-btn.active {
+    background-color: var(--color-primary);
+    color: var(--color-secondary);
+}
+
+/* --- MEDIA QUERY PARA DESKTOP (Telas maiores que 768px) --- */
+@media (min-width: 768px) {
+    .selector-nav {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 20px;
+    }
+
+    .buttons-group {
+        width: auto;
+        gap: 12px;
+    }
+
+    .sport-btn {
+        flex: none;
+        padding: 10px 24px;
+        font-size: 1rem;
+    }
+}
