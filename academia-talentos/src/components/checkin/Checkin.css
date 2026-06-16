@@ -107,17 +107,16 @@
   visibility: hidden;
 }
 
-/* Cor base de célula vazia */
 .heatmap-cell.empty {
   background-color: #ebedf0;
   border: 1px solid rgba(0, 0, 0, 0.05);
 }
 
 /* ==========================================
-   🎨 MARCAÇÕES DE INTENSIDADE POR MODALIDADE
+    MARCAÇÕES DE INTENSIDADE POR MODALIDADE
    ========================================== */
 
-/* --- TÊNIS (Tons de Verde Limão/Neon) --- */
+/* --- Tênis  --- */
 .heatmap-cell.level-1[data-sport="tenis"],
 .heatmap-legend[data-sport="tenis"] .level-1::before {
   background-color: #e6ff80;
@@ -134,7 +133,7 @@
   border: 1px solid #4d6600;
 }
 
-/* --- BALLET (Tons de Rosa Sapatilha) --- */
+/* --- BALLET  --- */
 .heatmap-cell.level-1[data-sport="ballet"],
 .heatmap-legend[data-sport="ballet"] .level-1::before {
   background-color: #ffe0e5;
@@ -151,7 +150,7 @@
   border: 1px solid #991a30;
 }
 
-/* --- NATAÇÃO (Tons de Azul Oceano) --- */
+/* --- NATAÇÃO  --- */
 .heatmap-cell.level-1[data-sport="natacao"],
 .heatmap-legend[data-sport="natacao"] .level-1::before {
   background-color: #80c1e8;
