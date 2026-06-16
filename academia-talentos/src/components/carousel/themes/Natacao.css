@@ -1,0 +1,70 @@
+.natacao-wrapper {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.door-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  perspective: 1200px;
+}
+
+.door {
+  width: 50%;
+  height: 100%;
+  background-size: 200% 100%;
+  background-repeat: no-repeat;
+  box-sizing: border-box;
+  transition:
+    transform 0.8s cubic-bezier(0.25, 1, 0.5, 1),
+    opacity 0.8s ease;
+  transform-style: preserve-3d;
+}
+
+.left-door {
+  background-position: left center;
+  transform-origin: left center;
+  animation: abrirPortaEsquerda 0.8s forwards ease-in-out;
+}
+
+.right-door {
+  background-position: right center;
+  transform-origin: right center;
+  animation: abrirPortaDireita 0.8s forwards ease-in-out;
+}
+
+.display-img.theme-natacao {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Animação 3D */
+
+@keyframes abrirPortaEsquerda {
+  from {
+    transform: rotateY(0deg);
+    opacity: 1;
+  }
+  to {
+    transform: rotateY(-100deg);
+    opacity: 0;
+  }
+}
+
+@keyframes abrirPortaDireita {
+  from {
+    transform: rotateY(0deg);
+    opacity: 1;
+  }
+  to {
+    transform: rotateY(100deg);
+    opacity: 0;
+  }
+}

@@ -1,0 +1,32 @@
+.display-img.theme-ballet {
+  position: absolute;
+  width: 85%;
+  height: 85%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  box-sizing: border-box;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.display-img.theme-ballet.active-slide {
+  animation: entrarDaEsquerda 0.5s ease-out forwards;
+}
+
+.display-img.theme-ballet.static-stacked {
+  opacity: 0.85;
+}
+
+/* Animação do tema */
+
+@keyframes entrarDaEsquerda {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
