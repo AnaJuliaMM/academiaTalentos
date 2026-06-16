@@ -7,6 +7,7 @@ import './App.css'
 import { SportContext } from './context/SportContext'
 import { Selector } from './components/selector/Selector'
 import { Carousel } from './components/carousel/Carousel'
+import { Checkin } from './components/checkin/Checkin'
 
 
 function App() {
@@ -18,7 +19,8 @@ function App() {
       {/* Área Principal do Site */}
       <main style={{ marginTop: '20px' }}>
         <Carousel />
-        
+        <Checkin />
+
         {/* Mais para frente, o Check-in e o Heatmap entrarão aqui embaixo */}
       </main>
     </div>
